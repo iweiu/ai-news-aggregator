@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T18:51:55.174Z",
+  "generated_at": "2026-12-17T23:25:18.724Z",
   "sites": [
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 261,
+      "duration_ms": 472,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 644,
+      "duration_ms": 509,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 6252,
+      "duration_ms": 5901,
       "error": "HTTP 502"
     },
     {
@@ -30,23 +30,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 543,
+      "duration_ms": 260,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3004,
-      "duration_ms": 931,
+      "item_count": 2981,
+      "duration_ms": 802,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 73,
-      "duration_ms": 1189,
+      "item_count": 72,
+      "duration_ms": 834,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5729,
+      "duration_ms": 6139,
       "error": "fetch failed"
     },
     {
@@ -62,7 +62,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1244,
+      "duration_ms": 1360,
       "error": null
     },
     {
@@ -70,7 +70,7 @@
       "site_name": "AI今日热榜",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 238,
+      "duration_ms": 93,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 121,
-      "duration_ms": 2117,
+      "duration_ms": 1422,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "YouTube",
       "ok": true,
       "item_count": 45,
-      "duration_ms": 149,
+      "duration_ms": 866,
       "error": null
     },
     {
@@ -94,15 +94,15 @@
       "site_name": "新智元",
       "ok": true,
       "item_count": 51,
-      "duration_ms": 2998,
+      "duration_ms": 2783,
       "error": null
     },
     {
       "site_id": "wechat-rss",
       "site_name": "微信公众号",
       "ok": true,
-      "item_count": 155,
-      "duration_ms": 2031,
+      "item_count": 163,
+      "duration_ms": 940,
       "error": null
     }
   ],
@@ -115,9 +115,9 @@
     "bestblogs",
     "aihot"
   ],
-  "fetched_raw_items": 4618,
-  "items_before_topic_filter": 21142,
-  "items_in_24h": 725,
+  "fetched_raw_items": 4602,
+  "items_before_topic_filter": 21890,
+  "items_in_24h": 704,
   "rss_opml": {
     "enabled": false,
     "path": null,
